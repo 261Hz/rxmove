@@ -1,0 +1,14 @@
+[project]
+name = "rxmove"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "anthropic>=0.97.0",
+    "chromadb>=1.5.8",
+    "pydantic-ai>=1.89.1",
+    "python-dotenv>=1.2.2",
+    "sentence-transformers>=5.4.1",
+    "streamlit>=1.57.0",
+]
