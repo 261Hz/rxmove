@@ -39,9 +39,12 @@ with col2:
 
     st.subheader("Medications")
     medications = st.multiselect(
-        "Current Medications",
-        ["insulin", "sulfonylurea", "beta blockers", "none"],
-        default=["none"]
+    "Current Medications",
+    ["insulin", "sulfonylurea", "beta blockers", 
+     "diuretics", "statins", "calcium channel blockers",
+     "ACE inhibitors / ARBs", "none"],
+    default=["none"]
+)
     )
 
     st.subheader("Function and Activity")
