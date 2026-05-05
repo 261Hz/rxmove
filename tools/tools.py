@@ -17,7 +17,17 @@ def calculate_body_metrics(height_in: float, weight_lbs: float,
     BMI classification: WHO standard thresholds
     Waist risk thresholds: 2013 AHA/ACC/TOS Obesity Guideline (PMC5819889)
     Jensen MD et al. https://pmc.ncbi.nlm.nih.gov/articles/PMC5819889/
+    
+    Known limitations:
+    - BMI does not adjust for age (may underestimate body fat in older adults)
+    - BMI does not distinguish muscle from fat (may overestimate risk in muscular patients)
+    - BMI may underestimate risk in patients of Asian descent at standard thresholds
+    - Waist circumference is used as a complementary measure to address these gaps
+    - Final clinical interpretation should account for age, ethnicity, and muscle mass
     """
+    # BMI formula (US standard): (weight_lbs / height_in^2) * 703
+    # Source: Cleveland Clinic, Body Mass Index (BMI)
+    # https://my.clevelandclinic.org/health/articles/9464-body-mass-index-bmi
     bmi = (weight_lbs / (height_in ** 2)) * 703
 
     # Waist circumference thresholds from 2013 AHA/ACC/TOS Obesity Guideline
