@@ -40,12 +40,12 @@ with col2:
     st.subheader("Medications")
     medications = st.multiselect(
     "Current Medications",
-    ["insulin", "sulfonylurea", "beta blockers", 
-     "diuretics", "statins", "calcium channel blockers",
-     "ACE inhibitors / ARBs", "none"],
+    ["metformin", "insulin", "sulfonylurea", "GLP-1 agonist",
+     "beta blockers", "ACE inhibitors / ARBs", 
+     "calcium channel blockers", "diuretics", 
+     "statins", "none"],
     default=["none"]
 )
-    )
 
     st.subheader("Function and Activity")
     mobility = st.selectbox("Mobility Level", ["full", "moderate", "limited"])
