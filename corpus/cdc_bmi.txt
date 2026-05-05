@@ -1,0 +1,172 @@
+Adult BMI Calculator | BMI | CDC
+Skip directly to site content
+Skip directly to search
+An official website of the United States government
+Here's how you know
+Official websites use .gov
+A
+.gov
+website belongs to an official government organization in the United States.
+Secure .gov websites use HTTPS
+A
+lock
+(
+) or
+https://
+means you've safely connected to the .gov website. Share sensitive information only on official, secure websites.
+June 26, 2024
+Español
+Adult BMI Calculator
+What to know
+Body mass index (BMI) is a calculated measure of weight relative to height. For adults, BMI is categorized into underweight, healthy weight, overweight, and obesity. Obesity is further subdivided into three classes. This BMI calculator is for adults 20 and older.
+Adult BMI Calculator
+This calculator provides BMI and the corresponding BMI category for adults 20 and older. For children and teens 2 through 19 years, use the
+BMI Calculator for Children and Teens
+.
+BMI is one potential health indicator and should be considered with other factors when assessing an individual's health. These factors may include a patient's medical history, health behaviors, physical exam findings, and laboratory findings. Read more
+About BMI
+.  Persons may consider seeking advice from their health care providers about their BMI. This calculator is not a substitute for professional medical advice.
+Adult BMI Calculator
+Adult BMI Calculator
+Español
+Reset
+Units
+US Customary Units
+Metric Units
+Please check the accuracy of the information you entered.
+Height
+feet (ft)
+inches (in)
+Please enter a height between 3 feet (36 in) and 9 feet (108 in).
+Please enter a height with inches between 0 and 11.
+Height
+centimeters (cm)
+Please enter a height between 91.44 cm and 274.32 cm.
+Weight
+pounds (lbs)
+Please enter a weight between 55 pounds and 1,000 pounds.
+Weight
+kilograms (kg)
+Please enter a weight between 24.947 kg and 453.592 kg.
+Calculate
+Back to Calculator
+Calculated Results
+0
+BMI
+category
+BMI Category
+Information Entered
+Height:
+Weight:
+Detailed Results
+Based on the information entered, your body mass index (BMI) is
+0
+, indicating your weight is in the
+category for adults of your height.
+Obesity is sub-divided into 3 classes, and your BMI falls into
+Class
+0
+, also called Severe Obesity
+.
+BMI Category Ranges Table
+BMI Category
+BMI Range
+Underweight
+Below 18.5
+Healthy Weight
+18.5 to 24.9
+Overweight
+25.0 to 29.9
+Obesity
+30.0 or greater
+Class 1 Obesity
+30.0 to 34.9
+Class 2 Obesity
+35.0 to 39.9
+Class 3 Obesity
+(Severe Obesity)
+40.0 or greater
+Detailed Results
+Maintaining a BMI in the Healthy Weight range is one way to support overall health as you age. Discuss your BMI with your healthcare provider as BMI may relate to your overall health and well-being. For more information about lifestyle approaches, visit
+Healthy Weight and Growth
+. BMI is a screening measure and is not intended to diagnose disease or illness.
+Discuss your BMI category with your healthcare provider as BMI may relate to your overall health and well-being. Your healthcare provider might determine possible reasons for
+underweight
+overweight
+excess weight
+and recommend support or treatment. BMI is a screening measure and is not intended to diagnose disease or illness.
+Remember
+Having
+excess weight
+severe
+obesity
+can increase your risk for chronic conditions, including high blood pressure, type 2 diabetes, and high cholesterol. Assess your risk with this 1-minute
+prediabetes risk test
+.
+Read more about
+health risks associated with obesity
+.
+For more information, visit
+About BMI
+or
+BMI Frequently Asked Questions
+.
+Related Resources
+Tips for Maintaining Healthy Weight
+Tips for Healthy Eating
+Staying Active at Any Size
+Obesity: Risk Factors, Data, and More
+Choosing a Safe & Successful Weight-loss Program
+Risk Factors for Obesity
+Weight Management
+CDC’s National Diabetes Prevention Program
+MOVE! Weight Management Program for Veterans
+Prescription Medications to Treat Overweight and Obesity
+Weight-loss (Metabolic & Bariatric) Surgery
+Back to Calculator
+Back to Calculator
+Error
+The calculated BMI appears to be out of range. Please check the accuracy of the information you entered.
+Information Entered
+Height:
+Weight:
+Recalculate
+Please wait while your BMI is calculated...
+Embed this widget on your site
+Copy and paste the code below:
+<iframe src="https://www.cdc.gov/bmi/adult-calculator/calculator.html" title="Adult BMI Calculator" height="640"></iframe>
+Copy code for this widget
+Copied
+Privacy Policy
+The Centers for Disease Control and Prevention (CDC) is committed to maintaining your privacy and protecting your personal information when you visit CDC websites, use CDC's mobile applications, or receive public health information from CDC. With respect to the collection, use, and disclosure of personally identifiable information (PII), CDC complies with all applicable federal laws.
+For more information visit CDC.gov:
+CDC Privacy Policy
+Disclaimer
+BMI is one potential health indicator and should be considered with other factors when assessing an individual's health. Persons may consider seeking advice from their health care providers about their BMI. This calculator is not a substitute for professional medical advice.
+Embed
+Privacy
+Disclaimer
+Return to Calculator
+Note: this calculator uses JavaScript. If you have JavaScript turned off or have problems using the calculator, use the formula for calculating BMI on
+About BMI
+.
+June 25, 2024
+Sources
+Print
+Share
+Facebook
+LinkedIn
+Twitter
+Syndicate
+Content Source:
+National Center for Chronic Disease Prevention and Health Promotion (NCCDPHP)
+;
+About the Division of Nutrition, Physical Activity, and Obesity
+BMI
+Body mass index (BMI) calculators are screening tools to estimate weight status. Too much or too little weight can be a health risk.
+View All
+Body Mass Index (BMI)
+FAQs
+Child and Teen BMI Calculator
+Adult BMI Calculator
+Sign up for Email Updates

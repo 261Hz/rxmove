@@ -1,0 +1,85 @@
+import streamlit as st
+from agent import generate_plan
+
+st.set_page_config(page_title="RxMove", page_icon="🏃", layout="wide")
+
+st.title("🏃 RxMove")
+st.subheader("Exercise Prescription Assistant for Cardiometabolic Patients")
+st.caption("For wellness nurses — draft plans only. Always apply clinical judgment before sharing with patients.")
+
+st.divider()
+
+col1, col2 = st.columns(2)
+
+with col1:
+    st.subheader("Patient Demographics")
+    age = st.number_input("Age", min_value=40, max_value=80, value=65)
+    sex = st.selectbox("Biological Sex", ["female", "male"])
+    height_in = st.number_input("Height (inches)", min_value=48, max_value=84, value=65)
+    weight_lbs = st.number_input("Weight (lbs)", min_value=80, max_value=500, value=180)
+    waist_in = st.number_input("Waist Circumference (inches)", min_value=20, max_value=80, value=38)
+
+    st.subheader("Vitals")
+    systolic_bp = st.number_input("Systolic BP (mmHg)", min_value=80, max_value=220, value=125)
+    diastolic_bp = st.number_input("Diastolic BP (mmHg)", min_value=50, max_value=140, value=80)
+
+with col2:
+    st.subheader("Conditions")
+    conditions = st.multiselect(
+        "Primary Conditions",
+        ["type 2 diabetes", "cardiovascular disease", "hypertension", 
+         "obesity", "metabolic syndrome"]
+    )
+
+    complications = st.multiselect(
+        "Diabetes Complications",
+        ["peripheral neuropathy", "autonomic neuropathy", "severe retinopathy",
+         "diabetic kidney disease", "unhealed foot ulcers"]
+    )
+
+    st.subheader("Medications")
+    medications = st.multiselect(
+        "Current Medications",
+        ["insulin", "sulfonylurea", "beta blockers", "none"],
+        default=["none"]
+    )
+
+    st.subheader("Function and Activity")
+    mobility = st.selectbox("Mobility Level", ["full", "moderate", "limited"])
+    assistive_device = st.selectbox("Assistive Device", ["none", "cane", "walker", "wheelchair"])
+    activity_level = st.selectbox(
+        "Current Activity Level",
+        ["sedentary", "lightly active", "moderately active", "regularly exercising"]
+    )
+
+st.subheader("Additional Notes")
+notes = st.text_area("Notes (optional)", placeholder="e.g. recently retired, prefers walking outdoors, has knee pain")
+
+st.divider()
+
+if st.button("Generate Exercise Plan", type="primary"):
+    if not conditions:
+        st.error("Please select at least one condition.")
+    else:
+        with st.spinner("Generating plan..."):
+            intake = {
+                "age": age,
+                "sex": sex,
+                "height_in": height_in,
+                "weight_lbs": weight_lbs,
+                "waist_in": waist_in,
+                "conditions": conditions,
+                "complications": complications if complications else ["none"],
+                "systolic_bp": systolic_bp,
+                "diastolic_bp": diastolic_bp,
+                "medications": medications,
+                "mobility": mobility,
+                "assistive_device": assistive_device,
+                "activity_level": activity_level,
+                "notes": notes if notes else "none"
+            }
+            
+            plan = generate_plan(intake)
+        
+        st.success("Plan generated. Review carefully before sharing with patient.")
+        st.markdown(plan)
