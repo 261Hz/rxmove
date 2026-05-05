@@ -2,6 +2,7 @@ import os
 from dotenv import load_dotenv
 from pydantic_ai import Agent
 from pydantic_ai.models.anthropic import AnthropicModel
+from pydantic_ai.messages import ToolCallPart, ToolReturnPart
 from tools.tools import (
     calculate_body_metrics,
     retrieve_guidelines,
@@ -59,8 +60,8 @@ Do not share with a patient without applying clinical judgment.
 )
 
 
-def generate_plan(intake: dict) -> str:
-    """Generate exercise plan from nurse intake form data."""
+def generate_plan(intake: dict) -> tuple[str, list[dict]]:
+    """Generate exercise plan and return plan + tool call trace."""
     prompt = f"""
 Generate an exercise plan for this patient:
 
@@ -79,11 +80,25 @@ Activity level: {intake['activity_level']}
 Notes: {intake.get('notes', 'none')}
 """
     result = agent.run_sync(prompt)
-    return result.output
+
+    # extract tool call trace
+    trace = []
+    for message in result.new_messages():
+        for part in message.parts:
+            if isinstance(part, ToolCallPart):
+                trace.append({
+                    "tool": part.tool_name,
+                    "input": str(part.args)[:300]
+                })
+            elif isinstance(part, ToolReturnPart):
+                trace.append({
+                    "result": str(part.content)[:300]
+                })
+
+    return result.output, trace
 
 
 if __name__ == "__main__":
-    # test case
     test_intake = {
         "age": 66,
         "sex": "male",
@@ -100,7 +115,17 @@ if __name__ == "__main__":
         "activity_level": "sedentary",
         "notes": "recently retired, wants to start walking"
     }
-    
+
     print("generating plan...")
-    plan = generate_plan(test_intake)
+    plan, trace = generate_plan(test_intake)
+
+    print("\n=== TOOL CALL TRACE ===")
+    for entry in trace:
+        if "tool" in entry:
+            print(f"\n🔧 TOOL: {entry['tool']}")
+            print(f"   INPUT: {entry['input']}")
+        elif "result" in entry:
+            print(f"   RESULT: {entry['result']}")
+
+    print("\n=== PLAN ===")
     print(plan)

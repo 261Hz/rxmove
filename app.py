@@ -82,7 +82,17 @@ if st.button("Generate Exercise Plan", type="primary"):
                 "notes": notes if notes else "none"
             }
             
-            plan = generate_plan(intake)
+            plan, trace = generate_plan(intake)
         
         st.success("Plan generated. Review carefully before sharing with patient.")
         st.markdown(plan)
+        
+        with st.expander("🔍 How this plan was generated (tool call trace)"):
+            for entry in trace:
+                if "tool" in entry:
+                    st.markdown(f"**🔧 Tool called:** `{entry['tool']}`")
+                    st.code(entry['input'], language="python")
+                elif "result" in entry:
+                    st.markdown("**📋 Result:**")
+                    st.code(entry['result'], language="python")
+                    st.divider()
