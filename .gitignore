@@ -11,3 +11,6 @@ wheels/
 
 # Environment variables
 .env
+
+# ChromaDB vector store
+chroma_db/
