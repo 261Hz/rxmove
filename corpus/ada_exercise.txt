@@ -1,60 +1,81 @@
-Get Started Safely | American Diabetes Association
-Skip to Main content
-main content start
-Fitness
-Get Started Safely
-It doesn’t matter whether you’ve been active in the past or not—you can still start now. But, if you have never been active or have not been active for a while, it is important to start slowly.
-Light activities like walking are fine for most people with diabetes. If you haven’t been active and feel unsure about your health, talk to your health care provider before doing anything more demanding. If you have any diabetes complications, there may be certain exercises you should avoid.
-Blood glucose (blood sugar) and exercise
-The impact of physical activity on your blood glucose will vary depending on how long you are active and many other factors.
-Get the facts when it comes to blood glucose and exercise.
-Exercising with diabetes complications
-Exercise is important, even if you're living with diabetes complications.
-Learn more about exercising safely with specific diabetes complications.
-Injury-free exercise safety tips
-There are a few simple things you can do to help prevent injuries, dehydration, and hypoglycemia when exercising.
-Don't let fear of an injury stop you from exercising with these quick safety tips!
-See your doctor
-Your health care provider should support you in your efforts to become more active.
-Step one: see your doctor.
-Keys to Fitness
-Read More
-Image
-Injury-Free Exercise Tips
-Here are a few simple things you can do to help prevent injuries when beginning an exercise plan.
-Read More
-Read More
-Image
-Overcome Roadblocks and Get Moving
-Check out some of our solutions to the most common roadblocks to physical activity.
-Read More
-Read More
-Image
-How Yoga Can Help You Reach Your Blood Glucose Goals
-If you’ve never done yoga before, you might want to consider rolling out a mat and making it part of your routine.
-Read More
-Read More
-Image
-The Health Benefits of Gardening
-Fitness comes in many shapes and forms, including gardening! Find out how.
-Read More
-Read More
-Image
-Balance and Avoiding Falls
-Not only can physical activity help you maintain balance, it may help slow aging-related cognitive decline.
-Read More
-Read More
-Image
-Breaking Sitting Streaks
-Boosting your health may be as easy as getting up more often!
-Read More
-Read More
-Image
-Weekly Exercise Target
-What's the magic number you should be aiming for with your fitness goals? Find out.
-Read More
-Give Today and Change lives!
-With your support, the American Diabetes Association® can continue our lifesaving work to make breakthroughs in research and provide people with the resources they need to fight diabetes.
-Give Today
+https://diabetes.org/health-wellness/fitness/blood-glucose-and-exercise
+Blood Glucose and Exercise
+There are a few ways that exercise lowers blood glucose (also known as blood sugar):
+
+* Insulin sensitivity is increased, so your muscle cells are better able to use any available insulin to take up glucose during and after activity.
+* When your muscles contract during activity, your cells are able to take up glucose and use it for energy whether insulin is available or not.
+This is how exercise can help lower blood glucose in the short term. And when you are active on a regular basis, it can also lower your A1C.
+Understanding Your Blood Glucose and Exercise
+The effect physical activity has on your blood glucose will vary depending on how long you are active and many other factors. Physical activity can lower your blood glucose up to 24 hours or more after your workout by making your body more sensitive to insulin.
+Become familiar with how your blood glucose responds to exercise. Checking your blood glucose level more often before and after exercise can help you see the benefits of activity. You also can use the results of your blood glucose checks to see how your body reacts to different activities. Understanding these patterns can help you prevent your blood glucose from going too high or too low.
 Advertisement
-x
+Hypoglycemia and Physical Activity
+People taking insulin or insulin secretagogues (oral diabetes pills that cause your pancreas to make more insulin) are at risk for hypoglycemia if insulin dose or carbohydrate intake is not adjusted with exercise. Checking your blood glucose before doing any physical activity is important to prevent hypoglycemia (low blood glucose). Talk to your diabetes care team (doctor, nurse, dietitian, or pharmacist) to find out if you are at risk for hypoglycemia.
+If you experience hypoglycemia during or after exercise, treat it immediately:
+Follow the 15-15 rule:
+1. Check your blood glucose.
+2. If your reading is 100 mg/dL or lower, have 15–20 grams of carbohydrate to raise your blood glucose. This may be:
+
+*     4 glucose tablets (4 grams per tablet), or
+*     1 glucose gel tube (15 grams per gel tube), or
+*     4 ounces (1/2 cup) of juice or regular soda (not diet), or
+*     1 tablespoon of sugar or honey
+3. Check your blood glucose again after 15 minutes. If it is still below 100 mg/dL, have another serving of 15 grams of carbohydrate.
+4. Repeat these steps every 15 minutes until your blood glucose is at least 100 mg/dL.
+If you want to continue your workout, you will usually need to take a break to treat your low blood glucose. Check to make sure your blood glucose has come back up above 100 mg/dl before starting to exercise again.
+Keep in mind that low blood glucose can occur during or long after physical activity. It is more likely to occur if you:
+
+* Take insulin or an insulin secretagogue
+* Skip meals 
+* Exercise for a long time
+* Exercise strenuously
+If hypoglycemia interferes with your exercise routine, talk to your health care provider about the best treatment plan for you. Your provider may suggest eating a small snack before you exercise or they may make an adjustment to your medication(s). For people engaging in long duration exercise, a combination of these two regimen changes may be necessary to prevent hypoglycemia during and after exercise.
+
+
+https://diabetes.org/health-wellness/fitness/exercising-diabetes-complications
+Exercising With Diabetes Complications
+If you want to know more about exercising safely with specific diabetes complications, check out the list below. It is also important to talk to your healthcare team.
+This can serve as a guide to the types of activity that might work for you.
+Heart disease
+Caution! Very strenuous activity, heavy lifting or straining, isometric exercises, exercise in extreme heat or cold.
+Beneficial Activities Moderate activity such as walking, daily chores, gardening, fishing. Moderate dynamic lifting, stretching. Activity in moderate climate.
+Advertisement
+High blood pressure
+Caution! Very strenuous activity, heavy lifting or straining and isometric exercise.
+Beneficial Activities Most moderate activity such as walking, moderate lifting, weight lifting with light weights and high repetitions, stretching.
+Nephropathy (Also refer to blood pressure guidelines)
+Caution! Strenuous activity.
+Beneficial Activities Light to moderate daily activities such as walking, light household chores, gardening, and water exercise.
+Peripheral neuropathy
+Caution! High-impact, strenuous, or prolonged weight-bearing activities such as walking a long distance, running on a treadmill, jumping/hopping, exercise in heat or cold, weight-bearing exercise when you have a foot injury, open sore, or ulcer.
+Beneficial Activities Light to moderate daily activities, exercise in a moderate climate, moderate weight-bearing activities that are low-impact (e.g. walking, cycling, swimming, chair exercises). Moderate weight-bearing exercises like walking are okay once foot ulcers have healed.
+*Those with peripheral neuropathy need to have appropriate footwear and should check their feet every day.
+Autonomic neuropathy
+Caution! Exercise in extreme heat where dehydration can occur, activities requiring rapid changes in movement that may result in fainting. Talk to your doctor before starting an exercise program—you may need an exercise stress test.
+Beneficial Activities Mild to moderate aerobic activities and resistance training, but increase the length of time you exercise slowly. Follow your doctor’s recommendations.
+Retinopathy
+Caution! Strenuous exercise, activities that require heavy lifting and straining, breath holding while lifting or pushing, isometric exercise, high-impact activities that cause jarring, head-down activities.
+Beneficial Activities Moderate activities that are low impact (e.g. walking, cycling, water exercise), moderate daily chores that do not involve heavy lifting, straining, or the head to be lower than the waist.
+Peripheral vascular disease
+Caution! High-Impact activities.
+Beneficial Activities Moderate walking (may do intermittent exercise with periods of walking followed by periods of rest), non-weight-bearing exercise: swimming cycling, chair exercises.
+Osteoporosis or arthritis
+Caution! High-Impact activities.
+Beneficial Activities Moderate daily activities, walking, water exercises, resistance exercise (e.g. light lifting activities), stretching.
+*Adapted from I Hate to Exercise, 2nd edition, by Charlotte Hayes, MMSc, MS, RD, CDE. ©American Diabetes Association.
+
+https://diabetes.org/health-wellness/fitness/injury-free-exercise-11-quick-safety-tips
+Injury-Free Exercise – 11 Quick Safety Tips
+Increasing your activity level is great for your diabetes and for your overall health, but it should be an enjoyable and safe experience. Here are a few simple things you can do to help prevent injuries, dehydration, and hypoglycemia when exercising:
+
+1. If you have never been active or haven't been active for a while, start slowly. If you feel unsure about your health, __[talk to your health care team](https://diabetes.org/health-wellness/fitness/see-your-doctor)__ about which activities are safest for you.  Your health care provider’s advice will depend on the condition of your heart, blood vessels, eyes, kidneys, feet, and nervous system. Still, many people with diabetes can do the same activities as someone without diabetes.  
+2. Warm up for 5 minutes before starting to exercise and cool down for 5 minutes after.  Your warm up or cool down should be a lower intensity than the rest of your time exercising. This helps get your blood flowing and warms up your joints.  
+3. Avoid doing activity in extremely hot or cold temperatures. Choose indoor options when the weather is extreme.  
+4. Drink plenty of water before, during, and after activity to stay hydrated.  
+5. If you feel a low coming on, be ready to test for it and treat it. Always carry a source of carbohydrate with you so you’ll be ready to treat low blood glucose (also known as low blood sugar). This is especially important if you are on insulin and have type 1 diabetes.  
+6. If exercising for an extended period (more than an hour or two), you may want to have a sports drink that provides carbohydrates. Be careful to check the nutrition facts though, you may need to water down the drink so that you don’t have too much, which can cause your blood sugar to spike.  
+7. Wear a medical identification bracelet, necklace, or a medical ID tag that identifies you as someone with diabetes in case of emergency, and carry a cell phone with you in case you need to call someone for assistance.  
+8. Activities should be energizing but not overly difficult.  Use the “talk test” to make sure you are not pushing yourself too hard. If you become short of breath and you can’t talk, then slow down. This is most important when you are just starting to increase the activity in your routine. As you become fit, you’ll be able to exercise at a higher intensity and chat with others while you do it.  
+9. Take care of your feet by wearing shoes and clean socks that fit you well.  You should also check inside your shoes before wearing them. Shoes with silica gel or air mid-soles are a good choice for weight-bearing activities like walking because they are built to reduce stress on your feet and joints. Socks that are made out of a material that reduces friction and pulls moisture away from your skin can also help protect your feet. Some examples are CoolMax, polypropylene, or acrylic (stay away from cotton).   
+10. Carefully inspect your feet before and after activity for blisters, redness, or other signs of irritation. Talk to your doctor if you have a foot injury or a non-healing blister, cut, or sore.  
+11. Stop doing an activity if you feel any pain, shortness of breath, or light-headedness. Talk to your doctor about any unusual symptoms that you experience.
