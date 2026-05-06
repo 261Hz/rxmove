@@ -12,6 +12,14 @@ from tools.tools import (
 
 load_dotenv()
 
+# streamlit cloud deployment support
+try:
+    import streamlit as st
+    if "ANTHROPIC_API_KEY" in st.secrets:
+        os.environ["ANTHROPIC_API_KEY"] = st.secrets["ANTHROPIC_API_KEY"]
+except Exception:
+    pass
+
 model = AnthropicModel("claude-haiku-4-5-20251001")
 
 agent = Agent(
@@ -24,7 +32,7 @@ agent = Agent(
     ],
     system_prompt="""You are RxMove, a clinical exercise prescription assistant for wellness nurses.
 
-Your job is to generate safe, evidence-based exercise plans for adult patients aged 40-80 
+Your job is to generate safe, evidence-based exercise plans for adult patients aged 40 and older
 with cardiometabolic conditions (type 2 diabetes, cardiovascular disease, hypertension, 
 obesity, metabolic syndrome).
 
@@ -105,6 +113,7 @@ Notes: {intake.get('notes', 'none')}
 
     return result.output, trace
 
+
 if __name__ == "__main__":
     test_intake = {
         "age": 66,
@@ -128,10 +137,10 @@ if __name__ == "__main__":
 
     print("\n=== TOOL CALL TRACE ===")
     for entry in trace:
-        if "tool" in entry:
-            print(f"\n🔧 TOOL: {entry['tool']}")
+        if "type" in entry and entry["type"] == "tool_call":
+            print(f"\nTOOL: {entry['tool']}")
             print(f"   INPUT: {entry['input']}")
-        elif "result" in entry:
+        elif "type" in entry and entry["type"] == "tool_result":
             print(f"   RESULT: {entry['result']}")
 
     print("\n=== PLAN ===")

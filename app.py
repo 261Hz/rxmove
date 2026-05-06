@@ -1,5 +1,12 @@
 import streamlit as st
+import os
+import subprocess
 from agent import generate_plan
+
+# auto-rebuild corpus if chroma_db doesn't exist (for streamlit cloud)
+if not os.path.exists("chroma_db"):
+    with st.spinner("Building knowledge base... first run only, takes about 60 seconds"):
+        subprocess.run(["python", "build_corpus.py"], check=True)
 
 SOURCE_URLS = {
     "cdc_adults.txt": ("CDC Physical Activity Guidelines", "https://www.cdc.gov/physical-activity-basics/guidelines/adults.html"),
