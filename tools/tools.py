@@ -1,12 +1,17 @@
 import chromadb
 from chromadb.utils import embedding_functions
 
-# initialize chromadb connection
-client = chromadb.PersistentClient(path="./chroma_db")
-ef = embedding_functions.SentenceTransformerEmbeddingFunction(
-    model_name="all-MiniLM-L6-v2"
-)
-collection = client.get_collection(name="guidelines", embedding_function=ef)
+_collection = None
+
+def get_collection():
+    global _collection
+    if _collection is None:
+        client = chromadb.PersistentClient(path="./chroma_db")
+        ef = embedding_functions.SentenceTransformerEmbeddingFunction(
+            model_name="all-MiniLM-L6-v2"
+        )
+        _collection = client.get_collection(name="guidelines", embedding_function=ef)
+    return _collection
 
 
 def calculate_body_metrics(height_in: float, weight_lbs: float,
@@ -59,7 +64,7 @@ def calculate_body_metrics(height_in: float, weight_lbs: float,
 
 def retrieve_guidelines(condition: str) -> str:
     """Retrieve relevant clinical guideline chunks for a condition."""
-    results = collection.query(
+    results = get_collection().query(
         query_texts=[condition],
         n_results=6
     )
