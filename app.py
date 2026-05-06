@@ -1,6 +1,20 @@
 import streamlit as st
 from agent import generate_plan
 
+SOURCE_URLS = {
+    "cdc_adults.txt": ("CDC Physical Activity Guidelines", "https://www.cdc.gov/physical-activity-basics/guidelines/adults.html"),
+    "cdc_diabetes.txt": ("CDC Diabetes and Physical Activity", "https://www.cdc.gov/diabetes/living-with/physical-activity.html"),
+    "nhlbi_heart.txt": ("NHLBI Heart-Healthy Living", "https://www.nhlbi.nih.gov/health/heart-healthy-living/physical-activity"),
+    "ada_exercise.txt": ("ADA Get Started Safely", "https://diabetes.org/health-wellness/fitness/getting-started-safely"),
+    "aha_recs.txt": ("AHA Physical Activity Recommendations", "https://www.heart.org/en/healthy-living/fitness/fitness-basics/aha-recs-for-physical-activity-in-adults"),
+    "medlineplus.txt": ("MedlinePlus Benefits of Exercise", "https://medlineplus.gov/benefitsofexercise.html"),
+    "cdc_bmi.txt": ("CDC Adult BMI Calculator", "https://www.cdc.gov/bmi/adult-calculator/index.html"),
+    "cleveland_hypertension.txt": ("Cleveland Clinic — Hypertension", "https://my.clevelandclinic.org/health/diseases/24666-isolated-systolic-hypertension"),
+    "cleveland_rpe.txt": ("Cleveland Clinic — Borg RPE Scale", "https://my.clevelandclinic.org/health/articles/17450-rated-perceived-exertion-rpe-scale"),
+    "hhs_guidelines.txt": ("HHS Physical Activity Guidelines 2nd Ed", "https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf"),
+    "aha_heart_rates.txt": ("AHA Target Heart Rates", "https://www.heart.org/en/healthy-living/fitness/fitness-basics/target-heart-rates"),
+}
+
 st.set_page_config(page_title="RxMove", page_icon="🏃", layout="wide")
 
 st.title("🏃 RxMove")
@@ -93,7 +107,7 @@ if st.button("Generate Exercise Plan", type="primary"):
         st.success("Plan generated. Review carefully before sharing with patient.")
         st.markdown(plan)
 
-        with st.expander("🔍 Agent reasoning and tool calls"):
+       with st.expander("🔍 Agent reasoning and tool calls"):
             for entry in trace:
                 if entry["type"] == "reasoning":
                     with st.expander("💭 Agent reasoning"):
@@ -103,4 +117,10 @@ if st.button("Generate Exercise Plan", type="primary"):
                         st.code(entry["input"], language="python")
                 elif entry["type"] == "tool_result":
                     with st.expander("📋 Tool result"):
-                        st.code(entry["result"], language="python")
+                        result_text = entry["result"]
+                        for filename, (label, url) in SOURCE_URLS.items():
+                            result_text = result_text.replace(
+                                f"[source: {filename}]",
+                                f"[source: [{label}]({url})]"
+                            )
+                        st.markdown(result_text)
