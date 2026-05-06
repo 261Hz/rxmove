@@ -107,7 +107,7 @@ if st.button("Generate Exercise Plan", type="primary"):
         st.success("Plan generated. Review carefully before sharing with patient.")
         st.markdown(plan)
 
-       with st.expander("🔍 Agent reasoning and tool calls"):
+        with st.expander("🔍 Agent reasoning and tool calls"):
             for entry in trace:
                 if entry["type"] == "reasoning":
                     with st.expander("💭 Agent reasoning"):
