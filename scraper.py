@@ -19,6 +19,7 @@ sources = {
     "corpus/aha_recs.txt": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/aha-recs-for-physical-activity-in-adults",
     "corpus/medlineplus.txt": "https://medlineplus.gov/benefitsofexercise.html",
     "corpus/cdc_bmi.txt": "https://www.cdc.gov/bmi/adult-calculator/index.html",
+    "corpus/cleveland_hypertension.txt": "https://my.clevelandclinic.org/health/diseases/24666-isolated-systolic-hypertension",
 }
 
 for output_file, url in sources.items():
