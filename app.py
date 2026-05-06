@@ -9,17 +9,17 @@ SOURCE_URLS = {
     "aha_recs.txt": ("AHA Physical Activity Recommendations", "https://www.heart.org/en/healthy-living/fitness/fitness-basics/aha-recs-for-physical-activity-in-adults"),
     "medlineplus.txt": ("MedlinePlus Benefits of Exercise", "https://medlineplus.gov/benefitsofexercise.html"),
     "cdc_bmi.txt": ("CDC Adult BMI Calculator", "https://www.cdc.gov/bmi/adult-calculator/index.html"),
-    "cleveland_hypertension.txt": ("Cleveland Clinic — Hypertension", "https://my.clevelandclinic.org/health/diseases/24666-isolated-systolic-hypertension"),
-    "cleveland_rpe.txt": ("Cleveland Clinic — Borg RPE Scale", "https://my.clevelandclinic.org/health/articles/17450-rated-perceived-exertion-rpe-scale"),
+    "cleveland_hypertension.txt": ("Cleveland Clinic - Hypertension", "https://my.clevelandclinic.org/health/diseases/24666-isolated-systolic-hypertension"),
+    "cleveland_rpe.txt": ("Cleveland Clinic - Borg RPE Scale", "https://my.clevelandclinic.org/health/articles/17450-rated-perceived-exertion-rpe-scale"),
     "hhs_guidelines.txt": ("HHS Physical Activity Guidelines 2nd Ed", "https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf"),
     "aha_heart_rates.txt": ("AHA Target Heart Rates", "https://www.heart.org/en/healthy-living/fitness/fitness-basics/target-heart-rates"),
 }
 
 st.set_page_config(page_title="RxMove", page_icon="🏃", layout="wide")
 
-st.title("🏃 RxMove")
+st.title("RxMove")
 st.subheader("Exercise Prescription Assistant for Cardiometabolic Patients")
-st.caption("For usage by nurses — draft plans only. Always apply clinical judgment before sharing with patients.")
+st.caption("For wellness nurses - draft plans only. Always apply clinical judgment before sharing with patients.")
 
 st.divider()
 
@@ -27,7 +27,7 @@ col1, col2 = st.columns(2)
 
 with col1:
     st.subheader("Patient Demographics")
-    age = st.number_input("Age", min_value=40, max_value=80, value=None, placeholder="40–80")
+    age = st.number_input("Age", min_value=40, max_value=120, value=None, placeholder="e.g. 65")
     sex = st.selectbox("Sex", ["", "female", "male"])
     height_in = st.number_input("Height (inches)", min_value=48, max_value=84, value=None, placeholder="e.g. 65")
     weight_lbs = st.number_input("Weight (lbs)", min_value=80, max_value=500, value=None, placeholder="e.g. 180")
@@ -71,6 +71,7 @@ with col2:
 
 st.subheader("Additional Notes")
 notes = st.text_area("Notes (optional)", placeholder="e.g. recently retired, prefers walking outdoors, has knee pain")
+st.caption("Do not enter any patient-identifying information (not inclusive to: name, date of birth, MRN, or other PHI). Enter clinical data only.")
 
 st.divider()
 
@@ -107,16 +108,16 @@ if st.button("Generate Exercise Plan", type="primary"):
         st.success("Plan generated. Review carefully before sharing with patient.")
         st.markdown(plan)
 
-        with st.expander("🔍 Agent reasoning and tool calls"):
+        with st.expander("Agent reasoning and tool calls"):
             for entry in trace:
                 if entry["type"] == "reasoning":
-                    with st.expander("💭 Agent reasoning"):
+                    with st.expander("Agent reasoning"):
                         st.write(entry["text"])
                 elif entry["type"] == "tool_call":
-                    with st.expander(f"🔧 Tool called: `{entry['tool']}`"):
+                    with st.expander(f"Tool called: {entry['tool']}"):
                         st.code(entry["input"], language="python")
                 elif entry["type"] == "tool_result":
-                    with st.expander("📋 Tool result"):
+                    with st.expander("Tool result"):
                         result_text = entry["result"]
                         for filename, (label, url) in SOURCE_URLS.items():
                             result_text = result_text.replace(
