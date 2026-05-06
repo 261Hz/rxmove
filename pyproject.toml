@@ -9,6 +9,7 @@ dependencies = [
     "beautifulsoup4>=4.14.3",
     "chromadb>=1.5.8",
     "pydantic-ai>=1.89.1",
+    "pypdf2>=3.0.1",
     "python-dotenv>=1.2.2",
     "requests>=2.33.1",
     "sentence-transformers>=5.4.1",
