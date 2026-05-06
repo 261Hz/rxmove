@@ -61,11 +61,15 @@ def retrieve_guidelines(condition: str) -> str:
     """Retrieve relevant clinical guideline chunks for a condition."""
     results = collection.query(
         query_texts=[condition],
-        n_results=2
+        n_results=6
     )
+    seen_sources = set()
     output = ""
     for doc, meta in zip(results['documents'][0], results['metadatas'][0]):
-        output += f"[source: {meta['source']}]\n{doc}\n\n"
+        source = meta['source']
+        if source not in seen_sources:
+            output += f"[source: {source}]\n{doc}\n\n"
+            seen_sources.add(source)
     return output
 
 
