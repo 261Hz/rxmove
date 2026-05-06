@@ -87,16 +87,23 @@ Notes: {intake.get('notes', 'none')}
         for part in message.parts:
             if isinstance(part, ToolCallPart):
                 trace.append({
+                    "type": "tool_call",
                     "tool": part.tool_name,
                     "input": str(part.args)[:300]
                 })
             elif isinstance(part, ToolReturnPart):
                 trace.append({
+                    "type": "tool_result",
                     "result": str(part.content)[:300]
                 })
+            elif hasattr(part, 'content') and isinstance(part.content, str):
+                if part.content.strip():
+                    trace.append({
+                        "type": "reasoning",
+                        "text": part.content.strip()[:500]
+                    })
 
     return result.output, trace
-
 
 if __name__ == "__main__":
     test_intake = {

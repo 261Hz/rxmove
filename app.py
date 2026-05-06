@@ -5,7 +5,7 @@ st.set_page_config(page_title="RxMove", page_icon="🏃", layout="wide")
 
 st.title("🏃 RxMove")
 st.subheader("Exercise Prescription Assistant for Cardiometabolic Patients")
-st.caption("For wellness nurses — draft plans only. Always apply clinical judgment before sharing with patients.")
+st.caption("For usage by nurses — draft plans only. Always apply clinical judgment before sharing with patients.")
 
 st.divider()
 
@@ -93,12 +93,14 @@ if st.button("Generate Exercise Plan", type="primary"):
         st.success("Plan generated. Review carefully before sharing with patient.")
         st.markdown(plan)
 
-        with st.expander("🔍 How this plan was generated (tool call trace)"):
+        with st.expander("🔍 Agent reasoning and tool calls"):
             for entry in trace:
-                if "tool" in entry:
-                    st.markdown(f"**🔧 Tool called:** `{entry['tool']}`")
-                    st.code(entry['input'], language="python")
-                elif "result" in entry:
-                    st.markdown("**📋 Result:**")
-                    st.code(entry['result'], language="python")
-                    st.divider()
+                if entry["type"] == "reasoning":
+                    with st.expander("💭 Agent reasoning"):
+                        st.write(entry["text"])
+                elif entry["type"] == "tool_call":
+                    with st.expander(f"🔧 Tool called: `{entry['tool']}`"):
+                        st.code(entry["input"], language="python")
+                elif entry["type"] == "tool_result":
+                    with st.expander("📋 Tool result"):
+                        st.code(entry["result"], language="python")
