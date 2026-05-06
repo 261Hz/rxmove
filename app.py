@@ -1,5 +1,6 @@
 import streamlit as st
 import os
+from agent import generate_plan
 
 # auto-rebuild corpus if chroma_db doesn't exist (for streamlit cloud)
 if not os.path.exists("chroma_db"):
