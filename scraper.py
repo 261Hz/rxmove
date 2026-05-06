@@ -20,6 +20,7 @@ sources = {
     "corpus/medlineplus.txt": "https://medlineplus.gov/benefitsofexercise.html",
     "corpus/cdc_bmi.txt": "https://www.cdc.gov/bmi/adult-calculator/index.html",
     "corpus/cleveland_hypertension.txt": "https://my.clevelandclinic.org/health/diseases/24666-isolated-systolic-hypertension",
+    "corpus/cleveland_rpe.txt": "https://my.clevelandclinic.org/health/articles/17450-rated-perceived-exertion-rpe-scale",
 }
 
 for output_file, url in sources.items():

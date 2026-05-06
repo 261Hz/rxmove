@@ -119,6 +119,9 @@ def verify_constraints(plan: str, conditions: list,
     """Verify generated plan against safety constraints.
     
     Sources:
+    # RPE substitution source: Cleveland Clinic, Borg RPE Scale
+    # https://my.clevelandclinic.org/health/articles/17450-rated-perceived-exertion-rpe-scale
+    # Borg RPE 6-20 scale: 12-14 = moderate intensity
     - Beta blocker/autonomic neuropathy RPE substitution: ACSM 2022
     - Retinopathy restrictions: ADA Standards of Care 2025
     - Peripheral neuropathy: ADA Standards of Care 2025
