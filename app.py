@@ -13,21 +13,21 @@ col1, col2 = st.columns(2)
 
 with col1:
     st.subheader("Patient Demographics")
-    age = st.number_input("Age", min_value=40, max_value=80, value=65)
-    sex = st.selectbox("Sex", ["female", "male"])
-    height_in = st.number_input("Height (inches)", min_value=48, max_value=84, value=65)
-    weight_lbs = st.number_input("Weight (lbs)", min_value=80, max_value=500, value=180)
-    waist_in = st.number_input("Waist Circumference (inches)", min_value=20, max_value=80, value=38)
+    age = st.number_input("Age", min_value=40, max_value=80, value=None, placeholder="40–80")
+    sex = st.selectbox("Biological Sex", ["", "female", "male"])
+    height_in = st.number_input("Height (inches)", min_value=48, max_value=84, value=None, placeholder="e.g. 65")
+    weight_lbs = st.number_input("Weight (lbs)", min_value=80, max_value=500, value=None, placeholder="e.g. 180")
+    waist_in = st.number_input("Waist Circumference (inches)", min_value=20, max_value=80, value=None, placeholder="e.g. 38")
 
     st.subheader("Vitals")
-    systolic_bp = st.number_input("Systolic BP (mmHg)", min_value=80, max_value=220, value=125)
-    diastolic_bp = st.number_input("Diastolic BP (mmHg)", min_value=50, max_value=140, value=80)
+    systolic_bp = st.number_input("Systolic BP (mmHg)", min_value=80, max_value=220, value=None, placeholder="e.g. 125")
+    diastolic_bp = st.number_input("Diastolic BP (mmHg)", min_value=50, max_value=140, value=None, placeholder="e.g. 80")
 
 with col2:
     st.subheader("Conditions")
     conditions = st.multiselect(
         "Primary Conditions",
-        ["type 2 diabetes", "cardiovascular disease", "hypertension", 
+        ["type 2 diabetes", "cardiovascular disease", "hypertension",
          "obesity", "metabolic syndrome"]
     )
 
@@ -39,20 +39,20 @@ with col2:
 
     st.subheader("Medications")
     medications = st.multiselect(
-    "Current Medications",
-    ["metformin", "insulin", "sulfonylurea", "GLP-1 agonist",
-     "beta blockers", "ACE inhibitors / ARBs", 
-     "calcium channel blockers", "diuretics", 
-     "statins", "none"],
-    default=["none"]
-)
+        "Current Medications",
+        ["metformin", "insulin", "sulfonylurea", "GLP-1 agonist",
+         "beta blockers", "ACE inhibitors / ARBs",
+         "calcium channel blockers", "diuretics",
+         "statins", "none"],
+        default=[]
+    )
 
     st.subheader("Function and Activity")
-    mobility = st.selectbox("Mobility Level", ["full", "moderate", "limited"])
-    assistive_device = st.selectbox("Assistive Device", ["none", "cane", "walker", "wheelchair"])
+    mobility = st.selectbox("Mobility Level", ["", "full", "moderate", "limited"])
+    assistive_device = st.selectbox("Assistive Device", ["", "none", "cane", "walker", "wheelchair"])
     activity_level = st.selectbox(
         "Current Activity Level",
-        ["sedentary", "lightly active", "moderately active", "regularly exercising"]
+        ["", "sedentary", "lightly active", "moderately active", "regularly exercising"]
     )
 
 st.subheader("Additional Notes")
@@ -67,6 +67,8 @@ if st.button("Generate Exercise Plan", type="primary"):
         st.error("Please fill in all demographic fields.")
     elif not sex or not mobility or not activity_level:
         st.error("Please complete all required fields.")
+    elif not systolic_bp or not diastolic_bp:
+        st.error("Please enter blood pressure values.")
     else:
         with st.spinner("Generating plan..."):
             intake = {
@@ -79,18 +81,18 @@ if st.button("Generate Exercise Plan", type="primary"):
                 "complications": complications if complications else ["none"],
                 "systolic_bp": systolic_bp,
                 "diastolic_bp": diastolic_bp,
-                "medications": medications,
+                "medications": medications if medications else ["none"],
                 "mobility": mobility,
-                "assistive_device": assistive_device,
+                "assistive_device": assistive_device if assistive_device else "none",
                 "activity_level": activity_level,
                 "notes": notes if notes else "none"
             }
-            
+
             plan, trace = generate_plan(intake)
-        
+
         st.success("Plan generated. Review carefully before sharing with patient.")
         st.markdown(plan)
-        
+
         with st.expander("🔍 How this plan was generated (tool call trace)"):
             for entry in trace:
                 if "tool" in entry:
