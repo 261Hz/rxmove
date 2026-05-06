@@ -14,7 +14,7 @@ col1, col2 = st.columns(2)
 with col1:
     st.subheader("Patient Demographics")
     age = st.number_input("Age", min_value=40, max_value=80, value=None, placeholder="40–80")
-    sex = st.selectbox("Biological Sex", ["", "female", "male"])
+    sex = st.selectbox("Sex", ["", "female", "male"])
     height_in = st.number_input("Height (inches)", min_value=48, max_value=84, value=None, placeholder="e.g. 65")
     weight_lbs = st.number_input("Weight (lbs)", min_value=80, max_value=500, value=None, placeholder="e.g. 180")
     waist_in = st.number_input("Waist Circumference (inches)", min_value=20, max_value=80, value=None, placeholder="e.g. 38")
