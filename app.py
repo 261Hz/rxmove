@@ -63,7 +63,7 @@ st.divider()
 if st.button("Generate Exercise Plan", type="primary"):
     if not conditions:
         st.error("Please select at least one condition.")
-        elif not age or not height_in or not weight_lbs or not waist_in:
+    elif not age or not height_in or not weight_lbs or not waist_in:
         st.error("Please fill in all demographic fields.")
     elif not sex or not mobility or not activity_level:
         st.error("Please complete all required fields.")
