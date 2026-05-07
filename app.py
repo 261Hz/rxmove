@@ -47,14 +47,14 @@ with col2:
     st.subheader("Conditions")
     conditions = st.multiselect(
         "Primary Conditions",
-        ["type 2 diabetes", "cardiovascular disease", "hypertension",
+        ["pre-diabetes", "type 2 diabetes", "cardiovascular disease", "hypertension",
          "obesity", "metabolic syndrome"]
     )
 
     complications = st.multiselect(
         "Diabetes Complications",
         ["peripheral neuropathy", "autonomic neuropathy", "severe retinopathy",
-         "diabetic kidney disease", "unhealed foot ulcers"]
+         "diabetic kidney disease", "unhealed foot ulcers", "N/A"]
     )
 
     st.subheader("Medications")
@@ -63,7 +63,7 @@ with col2:
         ["metformin", "insulin", "sulfonylurea", "GLP-1 agonist",
          "beta blockers", "ACE inhibitors / ARBs",
          "calcium channel blockers", "diuretics",
-         "statins", "none"],
+         "statins", "none", "other (enter in notes)"],
         default=[]
     )
 
