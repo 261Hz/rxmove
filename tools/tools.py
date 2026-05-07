@@ -132,7 +132,7 @@ def verify_constraints(plan: str, conditions: list,
     - Peripheral neuropathy: ADA Standards of Care 2025
     - Hypoglycemia rule of 15: ADA Standards of Care 2025
       https://diabetesjournals.org/care/article/48/Supplement_1/S128/157561/
-    - Diuretics/statins/CCB: UpToDate exercise and cardiometabolic medications
+    - Diuretics/statins/CCB: AHA/ACC cardiovascular medication guidelines
     """
     warnings = []
     modifications = []
