@@ -47,8 +47,9 @@ with col2:
     st.subheader("Conditions")
     conditions = st.multiselect(
         "Primary Conditions",
-        ["pre-diabetes", "type 2 diabetes", "cardiovascular disease", "hypertension",
-         "obesity", "metabolic syndrome"]
+        ["pre-diabetes", "type 2 diabetes", "cardiovascular disease", 
+ "history of MI or stroke", "hypertension", "hyperlipidemia",
+ "obesity", "metabolic syndrome"]
     )
 
     complications = st.multiselect(
