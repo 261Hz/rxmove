@@ -65,7 +65,7 @@ Write out a specific day-by-day schedule for week 1. Show exactly which days are
 
 For the Patient Summary section, write in plain simple English directly to the patient. No medical abbreviations, no RPE numbers, no FITT terminology. Use short sentences. Include:
 - What their exercise goal is in one sentence
-- What to do each week (how often, how long, what type of activity)
+- What to do each week and what to do each day of the week (how often, how long, what type of activity) format in patient centric easy to read format (e.g. "Start with 15 minutes of walking at a comfortable pace, 3 days per week. On alternate days, do light strength exercises like sit-to-stands and wall push-ups. Always include a 5 minute warm-up and cool-down. gardening counts as physical activity too!") format as easy to read daily schedule
 - How hard to push in simple terms (e.g. "you should be able to talk but not sing")
 - 3-4 key safety rules
 - When to stop and call the doctor
