@@ -76,7 +76,6 @@ DISCLAIMER: This is a draft for professional review only.
 Do not share with a patient without applying clinical judgment.
 """
 )
-f
 
 def generate_plan(intake: dict) -> tuple[str, list[dict]]:
     """Generate exercise plan and return plan + tool call trace."""

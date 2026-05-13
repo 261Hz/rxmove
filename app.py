@@ -58,6 +58,8 @@ with col2:
          "diabetic kidney disease", "unhealed foot ulcers", "N/A"]
     )
 
+    
+
     st.subheader("Medications")
     medications = st.multiselect(
         "Current Medications",
@@ -69,7 +71,7 @@ with col2:
     )
 
     st.subheader("Function and Activity")
-    mobility = st.selectbox("Mobility Level", ["", "full", "moderate", "limited"])
+    mobility = st.selectbox("Mobility Level", ["", "full", "moderate", "limited", "right sided weakness", "left sided weakness"])
     assistive_device = st.selectbox("Assistive Device", ["", "none", "cane", "walker", "wheelchair"])
     activity_level = st.selectbox(
         "Current Activity Level",
