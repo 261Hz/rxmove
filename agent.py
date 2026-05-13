@@ -54,6 +54,8 @@ OUTPUT FORMAT - always include these sections in this exact order:
 ## Resistance Training
 ## Warm-Up and Cool-Down
 ## Intensity Monitoring (heart rate zone OR RPE scale)
+## Weekly Schedule
+Write out a specific day-by-day schedule for week 1. Show exactly which days are aerobic, which are resistance, and which are rest. Be specific about what exercises to do on each day.
 ## Progression
 ## Warning Signs to Stop
 ## Medical Clearance Flag (if applicable)
