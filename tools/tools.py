@@ -171,10 +171,14 @@ def verify_constraints(plan: str, conditions: list,
     if "insulin" in medications or "sulfonylurea" in medications:
         modifications.append(
             "HYPOGLYCEMIA WARNING: Patient on insulin or sulfonylurea. "
-            "Add to plan: stop exercise immediately if tremor, sweating, "
-            "palpitations, dizziness, or confusion occurs. "
-            "Consume 15g fast-acting carbohydrate (glucose tablets, juice). "
-            "Recheck glucose in 15 minutes. Repeat if still below 70 mg/dL. "
+            "Add to plan: (1) Check blood glucose before every exercise session. "
+            "If below 100 mg/dL, consume 15g fast-acting carbohydrate and wait 15 minutes before starting. "
+            "If above 250 mg/dL, do not exercise — contact provider. "
+            "(2) Always carry fast-acting carbohydrates during exercise "
+            "(glucose tablets, juice box, or regular soda). "
+            "(3) Stop exercise immediately if tremor, sweating, palpitations, "
+            "dizziness, or confusion occurs. Consume 15g carbohydrate, "
+            "recheck in 15 minutes, repeat if still below 70 mg/dL. "
             "(ADA Standards of Care 2025)"
         )
 
