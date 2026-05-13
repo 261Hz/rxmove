@@ -76,7 +76,7 @@ DISCLAIMER: This is a draft for professional review only.
 Do not share with a patient without applying clinical judgment.
 """
 )
-
+f
 
 def generate_plan(intake: dict) -> tuple[str, list[dict]]:
     """Generate exercise plan and return plan + tool call trace."""
@@ -96,6 +96,8 @@ Mobility: {intake['mobility']}
 Assistive device: {intake.get('assistive_device', 'none')}
 Activity level: {intake['activity_level']}
 Notes: {intake.get('notes', 'none')}
+Surgery history: {', '.join(intake.get('surgery_history', ['none']))}
+Surgery recency: {intake.get('surgery_recency', 'none')}
 """
     result = agent.run_sync(prompt)
 

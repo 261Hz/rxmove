@@ -48,7 +48,7 @@ with col2:
     conditions = st.multiselect(
         "Primary Conditions",
         ["pre-diabetes", "type 2 diabetes", "cardiovascular disease", 
- "history of MI or stroke", "hypertension", "hyperlipidemia",
+ "history of MI", "history of stroke", "hypertension", "hyperlipidemia",
  "obesity", "metabolic syndrome"]
     )
 
@@ -75,6 +75,16 @@ with col2:
         "Current Activity Level",
         ["", "sedentary", "lightly active", "moderately active", "regularly exercising"]
     )
+st.subheader("Surgical History")
+surgery_history = st.multiselect(
+    "Recent Surgeries (select all that apply)",
+    ["hip replacement", "knee replacement", "foot/ankle surgery",
+     "cardiac surgery", "spinal surgery", "other orthopedic surgery", "none"]
+)
+surgery_recency = st.selectbox(
+    "Most recent surgery was",
+    ["", "less than 3 months ago", "3-6 months ago", "6-12 months ago", "more than 1 year ago"]
+)
 
 st.subheader("Additional Notes")
 notes = st.text_area("Notes (optional)", placeholder="e.g. recently retired, prefers walking outdoors, has knee pain")
@@ -107,7 +117,9 @@ if st.button("Generate Exercise Plan", type="primary"):
                 "mobility": mobility,
                 "assistive_device": assistive_device if assistive_device else "none",
                 "activity_level": activity_level,
-                "notes": notes if notes else "none"
+                "notes": notes if notes else "none",
+                "surgery_history": surgery_history if surgery_history else ["none"],
+                "surgery_recency": surgery_recency if surgery_recency else "none"
             }
 
             plan, trace = generate_plan(intake)
