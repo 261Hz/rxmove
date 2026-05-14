@@ -57,7 +57,8 @@ Every plan includes: Exercise Goal, Aerobic Exercise (FITT), Resistance Training
 **Live app:** [rxmove-medai.streamlit.app](https://rxmove-medai.streamlit.app)
  
 ### Screenshots
- 
+See PDF:
+https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:d719676e-803b-4478-b53a-6d686227ea7b 
 
 ---
  
