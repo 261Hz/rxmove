@@ -158,3 +158,11 @@ if st.button("Generate Exercise Plan", type="primary"):
                                 f"[source: [{label}]({url})]"
                             )
                         st.markdown(result_text)
+
+
+st.markdown(
+    '<a href="https://info.flagcounter.com/s7x1" style="display:none">'
+    '<img src="https://s01.flagcounter.com/count/s7x1/bg_050A05/txt_00CC44/border_050A05/columns_6/maxflags_250/viewers_0/labels_0/pageviews_0/flags_0/percent_0/" alt="Flag Counter" border="0">'
+    '</a>',
+    unsafe_allow_html=True,
+)
