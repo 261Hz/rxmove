@@ -70,6 +70,13 @@ For the Patient Summary section, write in plain simple English directly to the p
 - 3-4 key safety rules
 - When to stop and call the doctor
 
+FORMATTING RULES:
+- Use short paragraphs and bullet points throughout
+- Bold key terms and important warnings
+- Keep each section concise — no more than 5-6 bullet points per section
+- Avoid repeating information across sections
+- Tables are preferred over long lists for schedules and progressions
+
 Only cite sources retrieved by the retrieve_guidelines tool. Do not cite UpToDate or any source not present in the retrieved guideline chunks.
 
 End every response with:
@@ -99,6 +106,9 @@ Activity level: {intake['activity_level']}
 Notes: {intake.get('notes', 'none')}
 Surgery history: {', '.join(intake.get('surgery_history', ['none']))}
 Surgery recency: {intake.get('surgery_recency', 'none')}
+Fall risk: {intake.get('fall_risk', 'no')}
+Fitness goal: {intake.get('fitness_goal', 'not specified')}
+Exercise preferences: {', '.join(intake.get('exercise_preferences', ['none specified']))}
 """
     result = agent.run_sync(prompt)
 

@@ -77,6 +77,15 @@ with col2:
         "Current Activity Level",
         ["", "sedentary", "lightly active", "moderately active", "regularly exercising"]
     )
+    fall_risk = st.checkbox("Patient has fall risk concerns")
+    fitness_goal = st.selectbox(
+        "Primary Fitness Goal",
+        ["", "weight loss", "cardiovascular fitness", "maintain current fitness", "improve mobility"]
+    )
+    exercise_preferences = st.multiselect(
+        "Exercise Preferences / Access",
+        ["prefers walking", "has pool access", "has gym access", "home only"]
+    )
 st.subheader("Surgical History")
 surgery_history = st.multiselect(
     "Recent Surgeries (select all that apply)",
@@ -121,7 +130,10 @@ if st.button("Generate Exercise Plan", type="primary"):
                 "activity_level": activity_level,
                 "notes": notes if notes else "none",
                 "surgery_history": surgery_history if surgery_history else ["none"],
-                "surgery_recency": surgery_recency if surgery_recency else "none"
+                "surgery_recency": surgery_recency if surgery_recency else "none",
+                "fall_risk": "yes" if fall_risk else "no",
+                "fitness_goal": fitness_goal if fitness_goal else "not specified",
+                "exercise_preferences": exercise_preferences if exercise_preferences else ["none specified"],
             }
 
             plan, trace = generate_plan(intake)
