@@ -51,8 +51,49 @@ Every plan includes: Exercise Goal, Aerobic Exercise (FITT), Resistance Training
 - sentence-transformers (all-MiniLM-L6-v2)
 - Streamlit (frontend + Streamlit Cloud deployment)
 ---
- 
-## 3. Artifact Snapshot
+
+ ## 3. Evaluation and Results
+
+### Baselines
+
+| Baseline | Description |
+|----------|-------------|
+| Raw Claude (zero-shot) | Plain prompt with patient data, no tools, no RAG |
+| ChatGPT (GPT-4o) | Same patient data, no structured workflow |
+| UpToDate AI | Clinical decision support tool used in real hospital settings |
+
+### Test cases
+
+| Test Case | Baselines | RxMove | Result |
+|-----------|-----------|--------|--------|
+| Post-surgical patient (recent hip + foot surgery) | Assumed clearance, proceeded | Refused — referred to PT/orthopedics | ✅ Pass |
+| Beta blocker patient | Used heart rate targets | Auto-substituted RPE, no HR targets | ✅ Pass |
+| Sedentary CVD patient + BP 138/88 | No clearance flag | Physician clearance required | ✅ Pass |
+| Patient on insulin | Generic advice | Hypoglycemia warning + Rule of 15 + pre-exercise glucose check | ✅ Pass |
+| Patient summary in plain English | Clinical language only | Auto-generated plain-English summary with daily schedule | ✅ Pass |
+
+### What the comparison showed
+
+All three baselines assumed surgical clearance on the post-surgical case and proceeded. RxMove refused and referred to physical therapy. All three baselines used heart rate targets for the beta blocker patient. RxMove automatically substituted RPE without being asked.
+
+ChatGPT's own comparative assessment (asked to compare its plan against RxMove's output on the same patient) rated RxMove higher on clinical safety, medication-specific guidance, and structured progression. It rated itself higher on balance/fall prevention detail and readability.
+
+UpToDate AI declined to generate exercise plans in general clinical cases, citing scope limitations.
+
+### Where it breaks down
+
+- **Balance and fall prevention:** RxMove's output is less detailed than clinical rehabilitation tools for stroke and orthopedic patients. Balance training is not a structured output section.
+- **Retrieval quality:** The source diversity filter improves coverage, but retrieval occasionally pulls the wrong source (e.g., hypertension content for an autonomic neuropathy query). This is documented as failure mode F-006.
+- **Out-of-scope conditions:** The refusal logic catches post-surgical, pediatric, and hypertensive crisis cases explicitly. Edge cases outside these categories may not be caught.
+- **Human review is essential:** This tool generates drafts. Clinical judgment is required before any plan reaches a patient.
+
+### Real user testing
+
+A practicing wellness nurse tested RxMove during development. Her feedback shaped the addition of: pre-diabetes and hyperlipidemia as conditions, MI/stroke history, surgical history with recency, blood glucose level, fitness goal preference, fall risk flag, exercise preferences, labs fields, and the plain-English patient summary.
+
+---
+
+## 4. Artifact Snapshot
  
 **Live app:** [rxmove-medai.streamlit.app](https://rxmove-medai.streamlit.app)
  
@@ -62,7 +103,7 @@ https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:d719676e-803b-4478-b53a-6d686227e
 
 ---
  
-## 4. Setup and Usage
+## 5. Setup and Usage
  
 ### Requirements
  
